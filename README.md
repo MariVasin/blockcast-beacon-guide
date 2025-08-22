@@ -99,8 +99,8 @@ Backup this file safely! Without it, you cannot prove ownership of your node.
 1. Open the `Register URL` in Chrome.  
 2. Allow **location access** (or override with DevTools → Sensors → Custom Location).  
    Example: Frankfurt  
-   - Latitude: `50.1109`  
-   - Longitude: `8.6820`  
+   - Latitude: `60.1109`  
+   - Longitude: `85.6820`  
 3. Complete the registration on [app.blockcast.network](https://app.blockcast.network).
 
 ---
