@@ -149,4 +149,4 @@ docker compose logs -f blockcastd
 Congrats! Your Blockcast Beacon Node is now running and registered.
 
 ##  Tags
-#Blockcast #Beacon #Docker #Crypto #Web3 #Node #Guide #Blockchain #Validator
+#Blockcast #Beacon #Docker #Solana #Node #Guide #DePine
